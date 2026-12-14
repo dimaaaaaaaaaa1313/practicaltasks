@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "surname": "Соколов",
+    "name": "Иван",
+    "patronymic": "Алексеевич",
+    "birth_date": "2005-06-01",
+    "address": "Москва",
+    "phone": "+79990000001",
+    "faculty": "Информатика",
+    "course": 3,
+    "group": "ДЭ-15-24",
+    "average_grade": 4.7
+  },
+  {
+    "id": 2,
+    "surname": "Иванова",
+    "name": "Анна",
+    "patronymic": "Петровна",
+    "birth_date": "2006-03-02",
+    "address": "Казань",
+    "phone": "+79990000002",
+    "faculty": "Информатика",
+    "course": 2,
+    "group": "ДЭ-12-25",
+    "average_grade": 4.2
+  },
+  {
+    "id": 3,
+    "surname": "Петров",
+    "name": "Илья",
+    "patronymic": "Олегович",
+    "birth_date": "2004-08-07",
+    "address": "Москва",
+    "phone": "+79990000003",
+    "faculty": "Экономика",
+    "course": 3,
+    "group": "ЭК-11-24",
+    "average_grade": 3.8
+  }
+]
